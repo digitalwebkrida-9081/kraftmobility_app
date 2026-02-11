@@ -1,0 +1,16 @@
+Demo Users Credentials (from src/context/AuthContext.tsx):
+
+1. Approved User
+   Email: approved@kraft.com
+   Password: 123456
+   Status: approved
+
+2. Pending User
+   Email: pending@kraft.com
+   Password: 123456
+   Status: pending
+
+3. Denied User
+   Email: denied@kraft.com
+   Password: 123456
+   Status: denied
